@@ -7,3 +7,4 @@ Das ist die eine Datei, die Claude vor jeder Session liest und sich an alles hä
 4. ﻿﻿﻿Self-Improvement - Jeden Fehler notieren, nie wiederholen
 5. ﻿﻿﻿Auto Bug Fix - Bugs autonom fixen, kein
 Händchenhalten
+Simple Webseite mit Kontakt Formular
